@@ -24,7 +24,7 @@ Let's change to another example. If you are a client manager, you need to write 
 <pre>
 Hi John,
 
-As a valued customer of our business, we would like to provide you below new year packages ：
+As a valued customer of our business, we would like to offer you below new year packages ：
 1）One year free car wash 
 2) 15% discount on all your purchase between 2021/02/01 and 2021/05/01.
 
@@ -72,7 +72,7 @@ We now add content to this "template file" as below:
 {{{get_args client_id_passed  client_name_passed}}}
 Hi ###client_name_passed###,
 
-As a valued customer of our business, we would like to provide you below new year packages ：
+As a valued customer of our business, we would like to offer you below new year packages ：
 
 {{{define i}}}
 {{{set i=1}}}
