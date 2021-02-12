@@ -32,7 +32,7 @@ TSSML here can help you turn this letter into a template. You can use this templ
 Assume you are using Linux/Unix. 
 Firstly you can a empty file and name it as below:
 <pre>
-{{{fi_gen2 id in <<&lt;MY_CLIENT_DICT>>> name in {{{hash_keys <<<MY_CLIENT_DICT>>> ###id### client_name}}} fi_name: ###name###_###id###_letter.txt fi_args: ###id###  ###name###}}}
+{{{fi_gen2 id in &lt;&lt;&lt;MY_CLIENT_DICT>>> name in {{{hash_keys &lt;&lt;&lt;MY_CLIENT_DICT>>> ###id### client_name}}} fi_name: ###name###_###id###_letter.txt fi_args: ###id###  ###name###}}}
 </pre>
 Yes, this is a file name, not a statement in a file. And indeed MS Windows won't allow this name, but Linux does. We can discuss options on Windows later. For sure, it can be easily resolved. 
 
@@ -70,10 +70,10 @@ As a valued customer of our bank, we would like to provide you below new year pa
 {{{set i=###i###+1}}}
 foreach}}}
 
-You can also log in to our website to explore the most recent sale events with your promotion code "{{{lc ###client_name_passed###}}}_<<<VALIDATE_DATE_RANGE>>>".
+You can also log in to our website to explore the most recent sale events with your promotion code "{{{lc ###client_name_passed###}}}_&lt;&lt;&lt;VALIDATE_DATE_RANGE>>>".
 
 Sincerely,
-<<<MY_NAME>>>
+&lt;&lt;&lt;MY_NAME>>>
 </pre>
 
 
