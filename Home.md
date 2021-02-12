@@ -72,7 +72,7 @@ We now add content to this "template file" as below:
 {{{get_args client_id_passed  client_name_passed}}}
 Hi ###client_name_passed###,
 
-As a valued customer of our bank, we would like to provide you below new year packages ：
+As a valued customer of our business, we would like to provide you below new year packages ：
 
 {{{define i}}}
 {{{set i=1}}}
