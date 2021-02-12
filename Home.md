@@ -12,7 +12,7 @@ You provide your commands to SQL*Plus, who then acts as a interpreter. It detect
 select * from emp where ename=John
 
 But why we need a “language", isn't "&1" a simple and good solution?
-
+<pre>
 Let's change to another example. If you are a client manager, you need to write statement to a client like below:
 --------------------------------
 Hi John,
@@ -26,6 +26,7 @@ You can also log in to our website to explore the most recent sale events with y
 Sincerely,
 XXXXX
 -------------------------------
+</pre>
 You have 100+ such clients, and each might have different "bonus". And this is just one of your thousands things you want to do this year. You don't want to write program for each of such idea. And you do not want to bother your "Dev-Op" team to much on this.
 
 TSSML here can help you turn this letter into a template. You can use this template, easily adjust it and abandon it without regret.
