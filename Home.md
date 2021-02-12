@@ -64,7 +64,7 @@ No more trifles. A single "template" file for multiple clients is now created, b
 
 Now, we open this file , whose name is 
 <pre>
-{{{fi_gen2 id in &lt;&lt;&lt;MY_CLIENT_DICT>>> name in {{{hash_keys &lt;&lt;&lt;MY_CLIENT_DICT>>> ###id### client_name}}} 
+"{{{fi_gen2 id in &lt;&lt;&lt;MY_CLIENT_DICT>>> name in {{{hash_keys &lt;&lt;&lt;MY_CLIENT_DICT>>> ###id### client_name}}} 
 fi_name: ###name###_###id###_letter.txt fi_args: ###id###  ###name###}}}".
 </pre>
 We now add content to this "template file" as below:
