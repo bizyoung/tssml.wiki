@@ -32,7 +32,7 @@ TSSML here can help you turn this letter into a template. You can use this templ
 Assume you are using Linux/Unix. 
 Firstly you can a empty file and name it as below:
 <pre>
-{{{fi_gen2 id in <<<MY_CLIENT_DICT>>> name in {{{hash_keys <<<MY_CLIENT_DICT>>> ###id### client_name}}} fi_name: ###name###_###id###_letter.txt fi_args: ###id###  ###name###}}}
+{{{fi_gen2 id in <<\<MY_CLIENT_DICT\>>> name in {{{hash_keys <<<MY_CLIENT_DICT>>> ###id### client_name}}} fi_name: ###name###_###id###_letter.txt fi_args: ###id###  ###name###}}}
 </pre>
 Yes, this is a file name, not a statement in a file. And indeed MS Windows won't allow this name, but Linux does. We can discuss options on Windows later. For sure, it can be easily resolved. 
 
