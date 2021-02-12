@@ -62,8 +62,11 @@ Another question might be, why not use bare word? Again bare word is every word 
 
 No more trifles. A single "template" file for multiple clients is now created, but what is the content of the file?
 
-Now, we open this file , whose name is "{{{fi_gen2 id in <<<MY_CLIENT_DICT>>> name in {{{hash_keys <<<MY_CLIENT_DICT>>> ###id### client_name}}} fi_name: ###name###_###id###_letter.txt fi_args: ###id###  ###name###}}}".
-
+Now, we open this file , whose name is 
+<pre>
+{{{fi_gen2 id in &lt;&lt;&lt;MY_CLIENT_DICT>>> name in {{{hash_keys &lt;&lt;&lt;MY_CLIENT_DICT>>> ###id### client_name}}} 
+fi_name: ###name###_###id###_letter.txt fi_args: ###id###  ###name###}}}".
+</pre>
 We now add content to this "template file" as below:
 <pre>
 {{{get_args client_id_passed  client_name_passed}}}
