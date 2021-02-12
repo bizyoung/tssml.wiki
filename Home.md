@@ -2,12 +2,19 @@ Welcome to the tssml wiki!
 
 TSSML stands for Template Substitution Script Marker Language.  It is a jactation to call it "language", but anyway I patch this name will a "script", hoping to make it more opportune. 
 
-You must have used "substitution" in many occasions. For example, in SQL, you use  " select * from emp where name=&1",  where "&1" is a substitution variable. And when you run that in SQL*Plus, you got this:
+You must have used "substitution" in many occasions. For example, in SQL, you use  
+<pre> select * from emp where name=&1  
+where "&1" is a substitution variable.
+</pre> 
+And when you run that in SQL*Plus, you got this:
 <pre>
 SQL> select * from emp where ename = &1;
 Enter value for 1:
 </pre>
-You provide your commands to SQL*Plus, who then acts as a interpreter. It detects substitution variable and ask you for input. When you provide a value, e.g. 'John', above SQL is changed to select * from emp where ename='John' and SQL*Plus can execute it. If you used this before, you must known that you cannot provide John instead of 'John', because here is a pure text substitution -- whatever you provide replaces the placeholder "&1". We know that below SQL will fail, because John will be regarded as a keyword or a column name:
+You provide your commands to SQL*Plus, who then acts as a interpreter. It detects substitution variable and ask you for input. When you provide a value, e.g. 'John', above SQL is changed to 
+<pre>select * from emp where ename='John'
+</pre>
+and SQL*Plus can execute it. If you used this before, you must known that you cannot provide John instead of 'John', because here is a pure text substitution -- whatever you provide replaces the placeholder "&1". We know that below SQL will fail, because John will be regarded as a keyword or a column name:
 <pre>
 select * from emp where ename=John
 </pre>
