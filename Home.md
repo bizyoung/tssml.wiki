@@ -4,8 +4,9 @@ TSSML stands for Template Substitution Script Marker Language.  It is a jactatio
 
 You must have used "substitution" in many occasions. For example, in SQL, you use  
 <pre> select * from emp where name=&1  
-where "&1" is a substitution variable.
 </pre> 
+Here "&1" is a substitution variable.
+
 And when you run that in SQL*Plus, you got this:
 <pre>
 SQL> select * from emp where ename = &1;
