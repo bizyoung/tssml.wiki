@@ -3,14 +3,14 @@ Welcome to the tssml wiki!
 TSSML stands for Template Substitution Script Marker Language.  It is a jactation to call it "language", but anyway I patch this name will a "script", hoping to make it more opportune. 
 
 You must have used "substitution" in many occasions. For example, in SQL, you use  " select * from emp where name=&1",  where "&1" is a substitution variable. And when you run that in SQL*Plus, you got this:
-
+<pre>
 SQL> select * from emp where ename = &1;
 Enter value for 1:
-
+</pre>
 You provide your commands to SQL*Plus, who then acts as a interpreter. It detects substitution variable and ask you for input. When you provide a value, e.g. 'John', above SQL is changed to select * from emp where ename='John' and SQL*Plus can execute it. If you used this before, you must known that you cannot provide John instead of 'John', because here is a pure text substitution -- whatever you provide replaces the placeholder "&1". We know that below SQL will fail, because John will be regarded as a keyword or a column name:
-
+<pre>
 select * from emp where ename=John
-
+</pre>
 But why we need a “language", isn't "&1" a simple and good solution?
 Let's change to another example. If you are a client manager, you need to write statement to a client like below:
 <pre>
@@ -31,9 +31,9 @@ TSSML here can help you turn this letter into a template. You can use this templ
 
 Assume you are using Linux/Unix. 
 Firstly you can a empty file and name it as below:
-
+<pre>
 {{{fi_gen2 id in <<<MY_CLIENT_DICT>>> name in {{{hash_keys <<<MY_CLIENT_DICT>>> ###id### client_name}}} fi_name: ###name###_###id###_letter.txt fi_args: ###id###  ###name###}}}
-
+</pre>
 Yes, this is a file name, not a statement in a file. And indeed MS Windows won't allow this name, but Linux does. We can discuss options on Windows later. For sure, it can be easily resolved. 
 
 Basically, when "interpreter" sees this "file name", it will look into the MY_CLIENT_DICT to iterate each client id and the name associated with it. And it will create a letter(mail) file, the letter file will be named as "client_name"_"client_id"_letter.txt, e.g. John_0001_letter.txt, Tommy_0002_letter.txt, John_0003_letter.txt , etc. 
