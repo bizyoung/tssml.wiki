@@ -12,9 +12,8 @@ You provide your commands to SQL*Plus, who then acts as a interpreter. It detect
 select * from emp where ename=John
 
 But why we need a “language", isn't "&1" a simple and good solution?
-<pre>
 Let's change to another example. If you are a client manager, you need to write statement to a client like below:
---------------------------------
+<pre>
 Hi John,
 
 As a valued customer of our bank, we would like to provide you below new year packages ：
@@ -25,7 +24,6 @@ You can also log in to our website to explore the most recent sale events with y
 
 Sincerely,
 XXXXX
--------------------------------
 </pre>
 You have 100+ such clients, and each might have different "bonus". And this is just one of your thousands things you want to do this year. You don't want to write program for each of such idea. And you do not want to bother your "Dev-Op" team to much on this.
 
@@ -59,7 +57,7 @@ No more trifles. A single "template" file for multiple clients is now created, b
 Now, we open this file , whose name is "{{{fi_gen2 id in <<<MY_CLIENT_DICT>>> name in {{{hash_keys <<<MY_CLIENT_DICT>>> ###id### client_name}}} fi_name: ###name###_###id###_letter.txt fi_args: ###id###  ###name###}}}".
 
 We now add content to this "template file" as below:
-
+<pre>
 {{{get_args client_id_passed  client_name_passed}}}
 Hi ###client_name_passed###,
 
@@ -76,7 +74,7 @@ You can also log in to our website to explore the most recent sale events with y
 
 Sincerely,
 <<<MY_NAME>>>
-
+</pre>
 
 
 
