@@ -78,23 +78,9 @@ As a valued customer of our bank, we would like to provide you below new year pa
 {{{set i=###i###+1}}}
 foreach}}}
 
-You can also log in to our website to explore the most recent sale events with your promotion code "{{{lc ###client_name_passed###}}}_&lt;&lt;&lt;VALIDATE_DATE_RANGE>>>".
+You can also log in to our website to explore the most recent sale events with your promotion code "{{{lc ###client_name_passed###}}}_&lt;&lt;&lt;VALID_DATE_RANGE>>>".
 
 Sincerely,
 &lt;&lt;&lt;MY_NAME>>>
 </pre>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
