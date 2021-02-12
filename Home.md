@@ -48,7 +48,7 @@ Basically, when "interpreter" sees this "file name", it will look into the MY_CL
 
 But what the deuce is the <<<MY_CLIENT_DICT>>>? 
 
-We hope it is a hashtable properly structured as we wish. However, as the SQL example earlier, for which we hoped use would provide 'John' not John. It looks out of the scope of TSSML and becomes a responsibility of the user. Unlike 'John' that is so obvious to user, <<<MY_CLIENT_DICT>>> and its "proper" structure is too mystery for user to guess. We will discuss this later in this wiki. For now, we assume the interpreter understands it well, and we can focus on the syntax as first step.
+We hope it is a hashtable properly structured as we expect. However, as the SQL example earlier, for which we hoped use would provide 'John' not John. It looks out of the scope of TSSML and becomes a responsibility of the user. Unlike 'John' that is so obvious to user, <<<MY_CLIENT_DICT>>> and its "proper" structure is too mystery for user to guess. We will discuss this later in this wiki. For now, we assume the interpreter understands it well, and we can focus on the syntax as first step.
 
 Simply speaking,  &1 = <<<variable_name>>>> in TSSML. We enclose a substitution variable in TSSML with a pair of <<< , >>>. 
 And one new thing here is {{{function_name arg1 arg2 arg3....}}}. We enclose a function call in TSSML with a pair of {{{ , }}}. 
