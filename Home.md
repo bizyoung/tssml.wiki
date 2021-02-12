@@ -65,7 +65,7 @@ As a valued customer of our bank, we would like to provide you below new year pa
 
 {{{define i}}}
 {{{set i=1}}}
-{{{foreach m in {{{{hash_keys <<<AVAILABLE_PROMOTIONS>>> ###client_id_passed###}}}
+{{{foreach m in {{{{hash_keys &lt;&lt;&lt;AVAILABLE_PROMOTIONS>>> ###client_id_passed###}}}
 ###i###）###m### 
 {{{set i=###i###+1}}}
 foreach}}}
