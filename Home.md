@@ -23,7 +23,7 @@ Let's change to another example. If you are a client manager, you need to write 
 <pre>
 Hi John,
 
-As a valued customer of our bank, we would like to provide you below new year packages ：
+As a valued customer of our business, we would like to provide you below new year packages ：
 1）One year free car wash 
 2) 15% discount on all your purchase between 2021/02/01 and 2021/05/01.
 
